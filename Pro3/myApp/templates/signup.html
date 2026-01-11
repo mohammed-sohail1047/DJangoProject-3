@@ -1,0 +1,38 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up Page</title>
+</html>
+<body>
+    <header>
+        <h1>Welcome to My Django Application Sign Up Page</h1>
+        <nav>
+            <ul>
+                <li><a href="/home">Home</a></li>
+                <li><a href="/about">About</a></li>
+                <li><a href="/contact">Contact</a></li>
+                <li><a href="/login">Login</a></li>
+                <li><a href="/signup">Sign Up</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h2>Sign Up Page Content</h2>
+        <p>This is the sign up page of the Django application.</p>
+    </main>
+    <footer>
+        <p>&copy; 2024 My Django Application</p>
+    </footer> -->
+
+    {% extends 'base.html' %}
+
+    {% load static %}
+
+    {% block title %}Sign up Page{% endblock %}
+
+    {% block content %}
+        <h2>Sign Up Page Content</h2>
+        <p>This is the sign up page of the Django application.</p>
+    {% endblock %}

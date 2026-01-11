@@ -1,0 +1,45 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Base Page{% endblock %}</title>
+    <link rel="icon" type="image/png" href="{% static 'images/bmwImg.png' %}">
+    <link rel="stylesheet" href="{% static 'css/mystyles.css' %}">
+</head> 
+
+<body>
+    <!-- < -- Header Section Starts -->
+    <header>
+        <h1 style="color: red;">Welcome to My Django Application Base Page</h1>
+        <nav>
+            <ul>
+                <li><a href="/home">Home</a></li>
+                <li><a href="/about">About</a></li>
+                <li><a href="/contact">Contact</a></li>
+                <li><a href="/login">Login</a></li>
+                <li><a href="/signup">Sign Up</a></li>
+            </ul>
+        </nav>
+    </header>
+    <!-- Header Section Ends -->
+     <!-- <--Content Section Starts --> 
+    <main>
+        {% block content %}
+        <h2 class="myh2styles">Base Page Content</h2>
+        <p>This is the base page of the Django application.</p>
+        {% endblock %}
+    </main>
+    <!-- Content Section Ends --> 
+     <!-- <--Footer Section Starts --> 
+    <footer>
+        <h2 class="myh2styles">Footer..!</h2>
+        <p>&copy; 2024 My Django Application</p>
+    </footer>
+    <!-- Footer Section Ends --> 
+</body>
+</html>
+
+
+    
